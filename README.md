@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<h2 align="left">Hi 👋! My name is Yasin and I'm a Developer.</h2>
+<h2 align="left">Hi 👋! I'm Yasin .</h2>
 
 ###
 
